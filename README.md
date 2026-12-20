@@ -1,6 +1,6 @@
 # Hi, I'm Srivathsan 👋
 
-I study software engineering at Carleton, I'm an AI Developer Intern at CGI in Toronto, and in my spare time I'm trying to get a small robot car to behave.
+I study software engineering at Carleton, I'm an AI Developer Intern at CGI in Toronto, and in my spare time I'm trying to get a small robot car to behave. I'm looking for **Summer 2027 internships** in robotics, computer vision or applied AI.
 
 <a href="https://github.com/monex00/nagare">
   <img src="nagare/nagare.svg" width="100%" alt="My last year on GitHub drawn as a river, with a koi for each of my most active repositories" />
@@ -28,6 +28,7 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **[Countersign](https://github.com/Watson752/CounterSign)**<br/>Team project | A control layer for AI agents. Every action is checked against the agent's job, and nothing important ships until a person signs off. [Try it](https://countersign-wheat.vercel.app/) | Next.js, React, JavaScript, Tailwind CSS, shadcn/ui, Framer Motion, Three.js, Web Crypto, ML-DSA-65 signatures |
+| **[3D Bookshelf](https://github.com/Watson752/bookshelf)**<br/>Open source | Turns a reading list into an animated 3D bookshelf for GitHub profiles, ray traced on the CPU inside a reusable GitHub Action. [Use it](https://github.com/Watson752/bookshelf#use-it-on-your-profile) | C++20, CMake, libwebp, yaml-cpp, libcurl, GitHub Actions, Hardcover and Open Library APIs |
 | **[Audit Knowledge Retrieval](https://github.com/Watson752/CRA-IA-Knowledge-MVP)**<br/>Independent, public sources only | Answers audit questions with citations, using semantic search, keyword search and a graph of linked notes. | Python, PyTorch, Sentence Transformers, Qwen3 embeddings, BM25, NetworkX, OpenAI API, Obsidian |
 | **Happy Hour In My City (Private Repo)**<br/>Work for ATJ Consulting | Finds happy hours near you on a map, with a dashboard for restaurant owners. I built the full stack. [Try it](https://happyhourinmycity.com) | Next.js, TypeScript, shadcn/ui, Google APIs, Stripe, PWA, Vercel |
 | **[Brain Tumour Detection](https://github.com/Watson752/AI_Detection_Model)** | Classifies MRI slices as glioma or healthy, and shows which part of the scan drove the answer. | Python, TensorFlow, Keras, OpenCV, scikit-learn, NumPy, pydicom, Grad-CAM |
@@ -36,8 +37,8 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Onyx](https://github.com/Watson752/Onyx)**<br/>🥈 2nd place, Agentic Commerce Pioneers II (solo) | Restocks a café from the suppliers it already uses. It learns each store's checkout, compares delivered prices, and orders within one budget. | Next.js, TypeScript, Prisma, PostgreSQL (Neon), Tailwind CSS, Three.js, Agnic Checkout API, LLM request parsing |
-| **[Eco-Intelligence](https://github.com/Watson752/Eco-Intelligence-dashboard-TechnataHack24)**<br/>🥉 3rd of 50+ teams, Technata Hacks 2024 (team) | A dashboard for cutting router energy use, with live activity and heat monitoring. | Next.js, React, TypeScript, Tailwind CSS, ApexCharts, Framer Motion |
+| **[Onyx](https://github.com/Watson752/Onyx)**<br/>🥈 2nd place, Agentic Commerce Pioneers II (solo) | Restocks a café from the suppliers it already uses. It learns each store's checkout, compares delivered prices, and orders within one budget. [Try it](https://onyx-five-lemon.vercel.app) | Next.js, TypeScript, Prisma, PostgreSQL (Neon), Tailwind CSS, Three.js, Agnic Checkout API, LLM request parsing |
+| **[Eco-Intelligence](https://github.com/Watson752/Eco-Intelligence-dashboard-TechnataHack24)**<br/>🥉 3rd of 50+ teams, Technata Hacks 2024 (team) | A dashboard for cutting router energy use, with live activity and heat monitoring. [Try it](https://technata-24-dashboard.vercel.app) | Next.js, React, TypeScript, Tailwind CSS, ApexCharts, Framer Motion |
 | **[Route Optimizer](https://github.com/Watson752/Uottahacks7-route-optimizer)**<br/>uOttaHack 7 (team) | Plans routes around live traffic, with a map and an AI assistant. | React, TypeScript, Vite, Tailwind CSS, Leaflet, Supabase, Solace PubSub+, Groq |
 
 <details>
@@ -60,12 +61,12 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=light" /><img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=dark" height="32" alt="Python, Java, TypeScript, JavaScript, C++, Kotlin, R, Bash, HTML, CSS" /></picture><br/>SQL |
-| **Web and apps** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=light" /><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=dark" height="32" alt="React, Next.js, Node.js, Tailwind CSS, Three.js, Flask, Prisma, Android Studio" /></picture><br/>shadcn/ui, Framer Motion, Leaflet, Stripe, PWAs |
-| **AI and ML** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" /><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="32" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /></picture><br/>Keras, Ultralytics YOLO, Sentence Transformers, OpenAI API, Gemini API, Groq, Copilot Studio |
-| **Data** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=dark" height="32" alt="PostgreSQL, Supabase, MongoDB, SQLite, Firebase" /></picture><br/>pandas, NumPy, Plotly, Matplotlib, Streamlit, Power BI |
-| **Cloud and automation** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=light" /><img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=dark" height="32" alt="AWS, Azure, Docker, GitHub Actions, Vercel, Git, GitHub" /></picture><br/>n8n, Playwright, Apify, Solace PubSub+ |
-| **Robots and systems** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=light" /><img src="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=dark" height="32" alt="ROS 2, Raspberry Pi, Linux" /></picture><br/>SunFounder Robot HAT, STM32 (learning) |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=dark" height="32" alt="Python, Java, TypeScript, JavaScript, C++, Kotlin, R, Bash, HTML, CSS" /><br/>SQL |
+| **Web and apps** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=dark" height="32" alt="React, Next.js, Node.js, Tailwind CSS, Three.js, Flask, Prisma, Android Studio" /><br/>shadcn/ui, Framer Motion, Leaflet, Stripe, PWAs |
+| **AI and ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="32" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br/>Keras, Ultralytics YOLO, Sentence Transformers, OpenAI API, Gemini API, Groq, Copilot Studio |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=dark" height="32" alt="PostgreSQL, Supabase, MongoDB, SQLite, Firebase" /><br/>pandas, NumPy, Plotly, Matplotlib, Streamlit, Power BI |
+| **Cloud and automation** | <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=dark" height="32" alt="AWS, Azure, Docker, GitHub Actions, Vercel, Git, GitHub" /><br/>n8n, Playwright, Apify, Solace PubSub+ |
+| **Robots and systems** | <img src="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=dark" height="32" alt="ROS 2, Raspberry Pi, Linux" /><br/>SunFounder Robot HAT, STM32 (learning) |
 
 ## GitHub analytics
 
@@ -77,10 +78,6 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/stats-light.svg" />
-    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/stats-dark.svg" height="155" alt="Total commits, pull requests and repositories contributed to" />
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/languages-light.svg" />
     <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/languages-dark.svg" height="155" alt="Most used languages" />
