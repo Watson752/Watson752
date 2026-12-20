@@ -95,6 +95,5 @@ I'm looking for **Summer 2027 internships**, in industry or research. Big tech, 
   <a href="https://watson752.github.io/"><img src="https://img.shields.io/badge/Portfolio-watson752.github.io-c2402e?style=for-the-badge&labelColor=1d252b" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/srivathsan-murali"><img src="https://img.shields.io/badge/LinkedIn-Srivathsan%20Murali-c2402e?style=for-the-badge&labelColor=1d252b" alt="LinkedIn" /></a>
   <a href="mailto:watson.cu.28@gmail.com"><img src="https://img.shields.io/badge/Email-watson.cu.28%40gmail.com-c2402e?style=for-the-badge&labelColor=1d252b" alt="Email" /></a>
+  <a href="#say-hi"><img src="https://img.shields.io/badge/Discord-watsoncu28-c2402e?style=for-the-badge&labelColor=1d252b" alt="Discord: watsoncu28" /></a>
 </p>
-
-Discord: `watsoncu28`
