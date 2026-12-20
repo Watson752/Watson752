@@ -87,7 +87,18 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
   </picture>
 </p>
 
-## Say hi
+## Books I have Read
+
+<a href="https://github.com/Watson752/bookshelf">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/bookshelf/books-dark.webp" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/bookshelf/books-light.webp" width="100%" alt="Books I've read, on a 3D shelf. One at a time slides out and turns to show its cover" />
+  </picture>
+</a>
+
+Drawn by [bookshelf](https://github.com/Watson752/bookshelf), a 3D renderer I built in C++ for GitHub profiles.
+
+## Say Hi
 
 I'm looking for **Summer 2027 internships**, in industry or research. Big tech, robotics companies and research labs are all on my list, especially for work in robotics, computer vision or applied AI. I'm also happy to talk about any of the projects above.
 
