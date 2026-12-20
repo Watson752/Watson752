@@ -56,47 +56,34 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 
 ## Toolbox
 
-**Languages** (plus SQL)
+| Area | Tools |
+| --- | --- |
+| **Languages** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=light" /><img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=dark" height="32" alt="Python, Java, TypeScript, JavaScript, C++, Kotlin, R, Bash, HTML, CSS" /></picture><br/>SQL |
+| **Web and apps** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=light" /><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=dark" height="32" alt="React, Next.js, Node.js, Tailwind CSS, Three.js, Flask, Prisma, Android Studio" /></picture><br/>shadcn/ui, Framer Motion, Leaflet, Stripe, PWAs |
+| **AI and ML** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" /><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="32" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /></picture><br/>Keras, Ultralytics YOLO, Sentence Transformers, OpenAI API, Gemini API, Groq, Copilot Studio |
+| **Data** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=dark" height="32" alt="PostgreSQL, Supabase, MongoDB, SQLite, Firebase" /></picture><br/>pandas, NumPy, Plotly, Matplotlib, Streamlit, Power BI |
+| **Cloud and automation** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=light" /><img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=dark" height="32" alt="AWS, Azure, Docker, GitHub Actions, Vercel, Git, GitHub" /></picture><br/>n8n, Playwright, Apify, Solace PubSub+ |
+| **Robots and systems** | <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=light" /><img src="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=dark" height="32" alt="ROS 2, Raspberry Pi, Linux" /></picture><br/>SunFounder Robot HAT, STM32 (learning) |
 
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=dark" alt="Python, Java, TypeScript, JavaScript, C++, Kotlin, R, Bash, HTML, CSS" />
-</picture></p>
+## GitHub analytics
 
-**Web and apps** (plus shadcn/ui, Framer Motion, Leaflet, Stripe, PWAs)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/streak-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/streak-dark.svg" width="495" alt="Total contributions and longest streak" />
+  </picture>
+</p>
 
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Three.js, Flask, Prisma, Android Studio" />
-</picture></p>
-
-**AI and machine learning** (plus Keras, Ultralytics YOLO, Sentence Transformers, OpenAI API, Gemini API, Groq, Copilot Studio)
-
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
-</picture></p>
-
-**Data** (plus pandas, NumPy, Plotly, Matplotlib, Streamlit, Power BI)
-
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=light" />
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=dark" alt="PostgreSQL, Supabase, MongoDB, SQLite, Firebase" />
-</picture></p>
-
-**Cloud and automation** (plus n8n, Playwright, Apify, Solace PubSub+)
-
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=light" />
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=dark" alt="AWS, Azure, Docker, GitHub Actions, Vercel, Git, GitHub" />
-</picture></p>
-
-**Robots and systems** (plus SunFounder Robot HAT, STM32, which I'm learning)
-
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=dark" alt="ROS 2, Raspberry Pi, Linux" />
-</picture></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/stats-dark.svg" height="155" alt="Total commits, pull requests and repositories contributed to" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/languages-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/languages-dark.svg" height="155" alt="Most used languages" />
+  </picture>
+</p>
 
 ## Say hi
 
