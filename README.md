@@ -25,55 +25,77 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Countersign](https://github.com/Watson752/CounterSign)**<br/>Team project | A control layer for AI agents. Every action is checked against the agent's job, and nothing important ships until a person signs off. [Try it](https://countersign-wheat.vercel.app/) | Next.js, Tailwind, shadcn/ui |
-| **[Audit Knowledge Retrieval](https://github.com/Watson752/CRA-IA-Knowledge-MVP)**<br/>Independent, public sources only | Answers audit questions with citations, using semantic search, keyword search and a graph of linked notes. | Python, Qwen3 embeddings, BM25 |
-| **Happy Hour In My City (Private Repo)**<br/>Work for ATJ Consulting | Finds happy hours near you on a map, with a dashboard for restaurant owners. I built the full stack. [Try it](https://happyhourinmycity.com) | Next.js, TypeScript, Stripe |
-| **[Brain Tumour Detection](https://github.com/Watson752/AI_Detection_Model)** | Classifies MRI slices as glioma or healthy, and shows which part of the scan drove the answer. | TensorFlow, OpenCV, Grad-CAM |
+| **[Countersign](https://github.com/Watson752/CounterSign)**<br/>Team project | A control layer for AI agents. Every action is checked against the agent's job, and nothing important ships until a person signs off. [Try it](https://countersign-wheat.vercel.app/) | Next.js, React, JavaScript, Tailwind CSS, shadcn/ui, Framer Motion, Three.js, Web Crypto, ML-DSA-65 signatures |
+| **[Audit Knowledge Retrieval](https://github.com/Watson752/CRA-IA-Knowledge-MVP)**<br/>Independent, public sources only | Answers audit questions with citations, using semantic search, keyword search and a graph of linked notes. | Python, PyTorch, Sentence Transformers, Qwen3 embeddings, BM25, NetworkX, OpenAI API, Obsidian |
+| **Happy Hour In My City (Private Repo)**<br/>Work for ATJ Consulting | Finds happy hours near you on a map, with a dashboard for restaurant owners. I built the full stack. [Try it](https://happyhourinmycity.com) | Next.js, TypeScript, shadcn/ui, Google APIs, Stripe, PWA, Vercel |
+| **[Brain Tumour Detection](https://github.com/Watson752/AI_Detection_Model)** | Classifies MRI slices as glioma or healthy, and shows which part of the scan drove the answer. | Python, TensorFlow, Keras, OpenCV, scikit-learn, NumPy, pydicom, Grad-CAM |
 
 ### Hackathons
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Onyx](https://github.com/Watson752/Onyx)**<br/>🥈 2nd place, Agentic Commerce Pioneers II (solo) | Restocks a café from the suppliers it already uses. It learns each store's checkout, compares delivered prices, and orders within one budget. | TypeScript, Agnic Checkout |
-| **[Eco-Intelligence](https://github.com/Watson752/Eco-Intelligence-dashboard-TechnataHack24)**<br/>🥉 3rd of 50+ teams, Technata Hacks 2024 (team) | A dashboard for cutting router energy use, with live activity and heat monitoring. | Next.js, TypeScript |
-| **[Route Optimizer](https://github.com/Watson752/Uottahacks7-route-optimizer)**<br/>uOttaHack 7 (team) | Plans routes around live traffic, with a map and an AI assistant. | TypeScript |
+| **[Onyx](https://github.com/Watson752/Onyx)**<br/>🥈 2nd place, Agentic Commerce Pioneers II (solo) | Restocks a café from the suppliers it already uses. It learns each store's checkout, compares delivered prices, and orders within one budget. | Next.js, TypeScript, Prisma, PostgreSQL (Neon), Tailwind CSS, Three.js, Agnic Checkout API, LLM request parsing |
+| **[Eco-Intelligence](https://github.com/Watson752/Eco-Intelligence-dashboard-TechnataHack24)**<br/>🥉 3rd of 50+ teams, Technata Hacks 2024 (team) | A dashboard for cutting router energy use, with live activity and heat monitoring. | Next.js, React, TypeScript, Tailwind CSS, ApexCharts, Framer Motion |
+| **[Route Optimizer](https://github.com/Watson752/Uottahacks7-route-optimizer)**<br/>uOttaHack 7 (team) | Plans routes around live traffic, with a map and an AI assistant. | React, TypeScript, Vite, Tailwind CSS, Leaflet, Supabase, Solace PubSub+, Groq |
 
 <details>
 <summary><b>More projects and past work</b></summary>
 <br/>
 
-**Data**
-- [NSE Stock Tracker](https://github.com/Watson752/NSE-Stock-Tracker): live Indian stock data in Streamlit. This is where my interest in data started.
-- [Tax Complexity Dashboard](https://github.com/Watson752/International_tax_complexity_board): ranks how hard it is to pay taxes around the world, in Python and Power BI.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[NSE Stock Tracker](https://github.com/Watson752/NSE-Stock-Tracker)** | Live prices, financials and news for Indian stocks. This is where my interest in data started. | Python, Streamlit, pandas, Plotly, SQLite, yfinance |
+| **[Tax Complexity Dashboard](https://github.com/Watson752/International_tax_complexity_board)** | Ranks how hard it is to pay taxes around the world, using World Bank data. | Python, pandas, Power BI |
 
 **Before CGI**
-- Data Analyst co-op, Canada Revenue Agency (summer 2026)
-- Full Stack Developer, ATJ Consulting (February to September 2026)
-- Software Developer, Autonomous Robotics Carleton (fall 2025), where I learned Docker and ROS 2
+- Data Analyst co-op, Canada Revenue Agency (summer 2026). `Python` `SQL` `R`
+- Full Stack Developer, ATJ Consulting (February to September 2026). `Next.js` `TypeScript` `Stripe`
+- Software Developer, Autonomous Robotics Carleton (fall 2025), where I learned Docker and ROS 2. `C++` `ROS 2` `Docker` `Linux`
 
 </details>
 
 ## Toolbox
 
-**Software**
+**Languages** (plus SQL)
 
 <p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,js,ts,kotlin,react,nextjs,nodejs,postgres,mongodb&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,java,js,ts,kotlin,react,nextjs,nodejs,postgres,mongodb&theme=dark" alt="Python, Java, JavaScript, TypeScript, Kotlin, React, Next.js, Node.js, PostgreSQL, MongoDB" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,kotlin,r,bash,html,css&theme=dark" alt="Python, Java, TypeScript, JavaScript, C++, Kotlin, R, Bash, HTML, CSS" />
 </picture></p>
 
-**AI and data** (plus Pandas, Plotly, Streamlit and n8n)
+**Web and apps** (plus shadcn/ui, Framer Motion, Leaflet, Stripe, PWAs)
 
 <p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,aws&theme=light" />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,aws&theme=dark" alt="PyTorch, TensorFlow, OpenCV, AWS" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,threejs,flask,prisma,androidstudio&theme=dark" alt="React, Next.js, Node.js, Tailwind CSS, Three.js, Flask, Prisma, Android Studio" />
 </picture></p>
 
-**Robots and systems**
+**AI and machine learning** (plus Keras, Ultralytics YOLO, Sentence Transformers, OpenAI API, Gemini API, Groq, Copilot Studio)
 
 <p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp,ros,raspberrypi,linux,bash,docker,git&theme=light" />
-  <img src="https://skillicons.dev/icons?i=cpp,ros,raspberrypi,linux,bash,docker,git&theme=dark" alt="C++, ROS, Raspberry Pi, Linux, Bash, Docker, Git" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
+</picture></p>
+
+**Data** (plus pandas, NumPy, Plotly, Matplotlib, Streamlit, Power BI)
+
+<p><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,firebase&theme=dark" alt="PostgreSQL, Supabase, MongoDB, SQLite, Firebase" />
+</picture></p>
+
+**Cloud and automation** (plus n8n, Playwright, Apify, Solace PubSub+)
+
+<p><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=light" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,vercel,git,github&theme=dark" alt="AWS, Azure, Docker, GitHub Actions, Vercel, Git, GitHub" />
+</picture></p>
+
+**Robots and systems** (plus SunFounder Robot HAT, STM32, which I'm learning)
+
+<p><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ros,raspberrypi,linux&theme=dark" alt="ROS 2, Raspberry Pi, Linux" />
 </picture></p>
 
 ## Say hi
