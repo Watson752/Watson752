@@ -1,0 +1,124 @@
+# Where each cover came from. Written by the program, so there is no need to edit it.
+# complete is false if a site was down, and then the next run looks again.
+complete: true
+covers:
+  "12-rules-for-life-8b16befb":
+    title: "12 Rules for Life"
+    source: Hardcover
+    edition: "book 272075"
+    url: "https://assets.hardcover.app/editions/3852991/32c5a08d-4c2d-4ec3-9ddc-4f05cdfbb902.jpg"
+    pages: 409
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "1984-75641c46":
+    title: "1984"
+    source: Open Library
+    edition: "cover 9267242"
+    url: "https://covers.openlibrary.org/b/id/9267242-L.jpg?default=false"
+    pages: 336
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "and-there-was-light-8fb58bf8":
+    title: "And There Was Light"
+    source: Open Library
+    edition: "ISBN 9781608682690"
+    url: "https://covers.openlibrary.org/b/isbn/9781608682690-L.jpg?default=false"
+    pages: 304
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "lord-of-the-flies-40ee3007":
+    title: "Lord of the Flies"
+    source: Hardcover
+    edition: "book 374481"
+    url: "https://assets.hardcover.app/editions/5311461/6685526815468095-8016155.jpg"
+    pages: 208
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "malgudi-days-e5050fff":
+    title: "Malgudi Days"
+    source: Hardcover
+    edition: "edition 7245902"
+    url: "https://assets.hardcover.app/edition/7245902/d89b017aa6297b71176d72bfef6ccf43576c0d34.jpeg"
+    pages: 292
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "my-inventions-0b21ff7a":
+    title: "My Inventions"
+    source: Hardcover
+    edition: "edition 30638574"
+    url: "https://assets.hardcover.app/edition/30638574/7102300-L.jpg"
+    pages: 192
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "sapiens-7e378d38":
+    title: "Sapiens"
+    source: Hardcover
+    edition: "book 375634"
+    url: "https://assets.hardcover.app/edition/1014761/175a425a-fb6c-4cb6-afdc-6e1818246f9d.jpg"
+    pages: 443
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "so-good-they-cant-ignore-you-c10fb0cf":
+    title: "So Good They Can't Ignore You"
+    source: Open Library
+    edition: "OL25102032M"
+    url: "https://covers.openlibrary.org/b/id/9215292-L.jpg?default=false"
+    pages: 288
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "the-adventures-of-alexander-von-humboldt-739cbaef":
+    title: "The Adventures of Alexander von Humboldt"
+    source: Hardcover
+    edition: "edition 13553075"
+    url: "https://assets.hardcover.app/edition/13553075/8807364-L.jpg"
+    pages: 272
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "the-god-of-small-things-e68e04d6":
+    title: "The God of Small Things"
+    source: Hardcover
+    edition: "book 719"
+    url: "https://assets.hardcover.app/editions/26462647/6872387639204960-book-cover-the-god-of-small-things-by-arundhati-roy-3351402541.jpg"
+    pages: 321
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "the-old-man-and-the-sea-c8677985":
+    title: "The Old Man and the Sea"
+    source: Hardcover
+    edition: "book 2459793"
+    url: "https://assets.hardcover.app/external_data/4515554/808cf20566ea53d4113d3094a4d8e95425ad03a9.jpeg"
+    pages: 127
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
+  "to-kill-a-mockingbird-19284f36":
+    title: "To Kill a Mockingbird"
+    source: Hardcover
+    edition: "book 149361"
+    url: "https://assets.hardcover.app/edition/32422604/1e994e3a580b38fcb06b7c9d5dc0f19bd4f68eb6.jpeg"
+    pages: 320
+    pages_from: "Hardcover"
+    asked_hardcover: true
+    asked_open_library: false
+    look_again: false
