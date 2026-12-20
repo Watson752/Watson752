@@ -1,0 +1,79 @@
+# Saves the GitHub analytics cards into src/stats/ so the README never waits on an outside site.
+# If a card can't be generated, the run fails and the last good cards stay in place.
+name: stats cards
+on:
+  schedule:
+    - cron: "37 1 * * *" # every night, after nagare
+  push:
+    paths:
+      - ".github/workflows/stats-cards.yml" # also run when this file changes
+  workflow_dispatch: # or by hand from the Actions tab
+permissions:
+  contents: write
+concurrency:
+  group: stats-cards
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=true&disable_animations=true&bg_color=f4f0e8&title_color=c2402e&icon_color=c2402e&text_color=1d252b
+          path: src/stats/stats-light.svg
+          token: ${{ github.token }}
+          fail_on_error: "true"
+
+      - name: Languages card (light)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&hide_border=true&disable_animations=true&bg_color=f4f0e8&title_color=c2402e&icon_color=c2402e&text_color=1d252b
+          path: src/stats/languages-light.svg
+          token: ${{ github.token }}
+          fail_on_error: "true"
+
+      - name: Streak card (light)
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&hide_current_streak=true&disable_animations=true&background=F4F0E8&stroke=1D252B33&sideNums=C2402E&sideLabels=1D252B&dates=1D252B
+          path: src/stats/streak-light.svg
+          token: ${{ github.token }}
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20stats&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=true&disable_animations=true&bg_color=1d252b&title_color=d65a43&icon_color=d65a43&text_color=f4f0e8
+          path: src/stats/stats-dark.svg
+          token: ${{ github.token }}
+          fail_on_error: "true"
+
+      - name: Languages card (dark)
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=20&hide_border=true&disable_animations=true&bg_color=1d252b&title_color=d65a43&icon_color=d65a43&text_color=f4f0e8
+          path: src/stats/languages-dark.svg
+          token: ${{ github.token }}
+          fail_on_error: "true"
+
+      - name: Streak card (dark)
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&hide_current_streak=true&disable_animations=true&background=1D252B&stroke=F4F0E833&sideNums=D65A43&sideLabels=F4F0E8&dates=F4F0E8
+          path: src/stats/streak-dark.svg
+          token: ${{ github.token }}
+
+      - name: Save the cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/stats/*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update stats cards"
+          git pull --rebase
+          git push
