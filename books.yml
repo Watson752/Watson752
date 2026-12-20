@@ -1,0 +1,58 @@
+# My bookshelf. The shelf shows these in order, left to right.
+# status: reading, read or want     Optional: note, isbn, pages
+
+- title: My Inventions
+  author: Nikola Tesla
+  status: read
+  isbn: "9780143106616"
+  pages: 192
+
+- title: The Adventures of Alexander von Humboldt
+  author: Andrea Wulf
+  status: read
+  isbn: "9781524747374"
+  pages: 272
+
+- title: Malgudi Days
+  author: R. K. Narayan
+  status: read
+  isbn: "9780143039655"
+  pages: 288
+
+- title: "1984"
+  author: George Orwell
+  status: read
+
+- title: So Good They Can't Ignore You
+  author: Cal Newport
+  status: read
+
+- title: The God of Small Things
+  author: Arundhati Roy
+  status: read
+
+- title: And There Was Light
+  author: Jacques Lusseyran
+  status: read
+  isbn: "9781608682690"
+  pages: 282
+
+- title: The Old Man and the Sea
+  author: Ernest Hemingway
+  status: read
+
+- title: Sapiens
+  author: Yuval Noah Harari
+  status: read
+
+- title: Lord of the Flies
+  author: William Golding
+  status: read
+
+- title: To Kill a Mockingbird
+  author: Harper Lee
+  status: read
+
+- title: 12 Rules for Life
+  author: Jordan B. Peterson
+  status: read
