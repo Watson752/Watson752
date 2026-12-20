@@ -8,6 +8,8 @@ I study software engineering at Carleton, I'm an AI Developer Intern at CGI in T
 
 *Nagare* (流れ) is Japanese for a current. This one is my last year of work: every koi is a project, and the red one is whatever I touched last. It redraws itself every night.
 
+Credits: [monex00/nagare](https://github.com/monex00/nagare)
+
 ## A bit about me
 
 I wanted to be an astrophysicist first. I chose Carleton partly to keep the door to aerospace open, then software got hold of me. I started with data analysis, moved on to apps and automation, and now work in AI. Next I want to take it into the physical world, with robots, cameras and small boards.
@@ -69,19 +71,19 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/streak-light.svg" />
-    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/streak-dark.svg" width="495" alt="Total contributions and longest streak" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/streak-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/streak-dark.svg" width="495" alt="Total contributions and longest streak" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/stats-light.svg" />
-    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/stats-dark.svg" height="155" alt="Total commits, pull requests and repositories contributed to" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/stats-dark.svg" height="155" alt="Total commits, pull requests and repositories contributed to" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/languages-light.svg" />
-    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/profile/languages-dark.svg" height="155" alt="Most used languages" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/languages-light.svg" />
+    <img src="https://raw.githubusercontent.com/Watson752/Watson752/main/src/stats/languages-dark.svg" height="155" alt="Most used languages" />
   </picture>
 </p>
 
