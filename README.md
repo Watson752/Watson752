@@ -94,14 +94,3 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 </a>
 
 Drawn by [bookshelf](https://github.com/Watson752/bookshelf), a 3D renderer I built in C++ for GitHub profiles.
-
-## Say Hi
-
-I'm looking for **Summer 2027 internships**, in industry or research. Big tech, robotics companies and research labs are all on my list, especially for work in robotics, computer vision or applied AI. I'm also happy to talk about any of the projects above.
-
-<p>
-  <a href="https://watson752.github.io/"><img src="https://img.shields.io/badge/Portfolio-watson752.github.io-c2402e?style=for-the-badge&labelColor=1d252b" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/srivathsan-murali"><img src="https://img.shields.io/badge/LinkedIn-Srivathsan%20Murali-c2402e?style=for-the-badge&labelColor=1d252b" alt="LinkedIn" /></a>
-  <a href="mailto:watson.cu.28@gmail.com"><img src="https://img.shields.io/badge/Email-watson.cu.28%40gmail.com-c2402e?style=for-the-badge&labelColor=1d252b" alt="Email" /></a>
-  <a href="#say-hi"><img src="https://img.shields.io/badge/Discord-watsoncu28-c2402e?style=for-the-badge&labelColor=1d252b" alt="Discord: watsoncu28" /></a>
-</p>
