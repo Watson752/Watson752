@@ -1,4 +1,10 @@
-# Hi, I'm Srivathsan 👋
+<h1 align="center">Hi, I'm Srivathsan 👋</h1>
+
+<p align="center">
+  <a href="https://watson752.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/srivathsan-murali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:watson.cu.28@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge" alt="Email" /></a>
+</p>
 
 I study software engineering at Carleton, I'm an AI Developer Intern at CGI in Toronto, and in my spare time I'm trying to get a small robot car to behave. I'm looking for **Summer 2027 internships** in robotics, computer vision or applied AI.
 
@@ -17,7 +23,7 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 ## What I'm up to
 
 - 🏦 **CGI, Toronto.** Training Copilot agents and working in Azure and AWS cloud environments.
-- 🦌 **Blackbird UAV, Carleton.** Training detection models for a drone competition in summer 2027.
+- 🦌 **Blackbird UAV, Carleton.** Finished training a model that spots animal scat for our summer 2027 drone competition (AEAC). Now tuning the team's other detection models.
 - 🚗 **PiCar-X.** Building a robot car on a Raspberry Pi 4 and [writing down everything that breaks](https://github.com/Watson752/Picar-x-journal).
 - 👁️ **pi-vision.** A journal of my computer vision experiments on Raspberry Pi, one small project at a time.
 - 🤝 **Builders Collective Ottawa.** [Automating sponsor outreach](https://github.com/Watson752/BCO_Automation) with n8n and helping run events for student builders.
@@ -30,6 +36,7 @@ I wanted to be an astrophysicist first. I chose Carleton partly to keep the door
 | **[Countersign](https://github.com/Watson752/CounterSign)**<br/>Team project | A control layer for AI agents. Every action is checked against the agent's job, and nothing important ships until a person signs off. [Try it](https://countersign-wheat.vercel.app/) | Next.js, React, JavaScript, Tailwind CSS, shadcn/ui, Framer Motion, Three.js, Web Crypto, ML-DSA-65 signatures |
 | **[3D Bookshelf](https://github.com/Watson752/bookshelf)**<br/>Open source | Turns a reading list into an animated 3D bookshelf for GitHub profiles, ray traced on the CPU inside a reusable GitHub Action. [Use it](https://github.com/Watson752/bookshelf#use-it-on-your-profile) | C++20, CMake, libwebp, yaml-cpp, libcurl, GitHub Actions, Hardcover and Open Library APIs |
 | **[Audit Knowledge Retrieval](https://github.com/Watson752/CRA-IA-Knowledge-MVP)**<br/>Independent, public sources only | Answers audit questions with citations, using semantic search, keyword search and a graph of linked notes. | Python, PyTorch, Sentence Transformers, Qwen3 embeddings, BM25, NetworkX, OpenAI API, Obsidian |
+| **[Scat Detection (Blackbird UAV)](https://github.com/Blackbird-UAV/AEAC-2027/commits/feature/srivathsan/scat-finder)**<br/>My part of a team project, Carleton | Finds animal scat in images, for the team's drone to use at the AEAC 2027 competition. I prepared the dataset, augmented it and trained the model. | Python, PyTorch, Ultralytics YOLO, Roboflow |
 | **Happy Hour In My City (Private Repo)**<br/>Work for ATJ Consulting | Finds happy hours near you on a map, with a dashboard for restaurant owners. I built the full stack. [Try it](https://happyhourinmycity.com) | Next.js, TypeScript, shadcn/ui, Google APIs, Stripe, PWA, Vercel |
 | **[Brain Tumour Detection](https://github.com/Watson752/AI_Detection_Model)** | Classifies MRI slices as glioma or healthy, and shows which part of the scan drove the answer. | Python, TensorFlow, Keras, OpenCV, scikit-learn, NumPy, pydicom, Grad-CAM |
 
